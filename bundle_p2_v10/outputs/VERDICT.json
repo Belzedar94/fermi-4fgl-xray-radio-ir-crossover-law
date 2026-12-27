@@ -1,0 +1,28 @@
+{
+  "accepted_discovery": true,
+  "classification": "A · E2 · [PHYS]",
+  "domain_tag": "PHYS",
+  "evidence_tier": "E2",
+  "gates": {
+    "G1_west_erass1_sign_flip_and_dbic": true,
+    "G2_disjoint_east_2sxps_replication": true,
+    "G3_multi_observatory_reversal_and_bat_null": true,
+    "G4_unadjusted_and_recentered_cross_observatory_transfer": true,
+    "G5_band_endpoint_crossover_shift": true,
+    "G6_rest_frame_luminosity_and_censoring": true,
+    "G7_zero_fp_across_500_null_and_impostor_worlds": true,
+    "G8_clean_joint_4lac_lotss_and_1var_robustness": true
+  },
+  "gates_passed": 8,
+  "gates_total": 8,
+  "hunt_id": "multiwavelength-galaxy-connections",
+  "impact_class": "A",
+  "offline_evidence_cap": "E2",
+  "offline_impact_cap": "A",
+  "published_or_pushed": false,
+  "rationale": "Dynamic Scale v1.0 evaluation passed 8/8 offline gates (capped at A · E2 · [PHYS]) for the restricted between-source fitted projection claim: West eRASS1 dBIC(M1-M3)=+217.7, dBIC(B-M3)=+75.5 (b_L=+0.52 -> b_H=-1.44, z31=+6.3s); Disjoint East 2SXPS dBIC(M1-M3)=+172.2, dBIC(B-M3)=+43.2 (b_L=+0.85 -> b_H=-1.72, z31=+6.4s); Competing equal-parameter additive nonlinear Gamma_GeV baseline (M_AddGamma, zero state interaction) has lower BIC on full primaries (BIC_add - BIC_M3 = -15.1 West / -8.3 East; adding M3 interactions gains +19.1 West / -6.0 East), so state-alone derivative control on overlapping Gamma_GeV support remains unresolved (E1); AllWISE ^[ABC]{3} IR detection-only refits preserve opposite fitted slopes (dBIC31=+230.2 West / +185.0 East); Swift-BAT 14-195 keV shows no BIC support for M3 over M1: dBIC=-14.0 at q95 boundary (interior=-14.6; paired BAT-XRT contrast=+1.44+/-0.89); Unadjusted zero-shot West->East R2=+0.174 (z31=+4.02s), unadjusted reverse East->West R2=+0.161 (z31=+2.76s, recentered=+3.75s); Band endpoint shifts 2SXPS HB-SB d_sc=+0.250 (0/200<=0), eRASS1 p4-p1 d_sc=+0.366 (0/200<=0); 0/500 FP across declared null/impostor mocks (max null dBIC=-3.3).",
+  "revision": 11,
+  "schema": "discovery_classification_scale_v1.0",
+  "status": "CERTIFIED_MEASUREMENT_CROSSOVER_LAW",
+  "what_would_open_S": "Freeze a calibrated predictor (training scalers, band conversions, selection mask, predictive uncertainties) showing material reproducible improvement over strong common-loss baselines on an untouched instrument/epoch/sky, or directly model X-ray spectral slopes, curvature, and contemporaneous broadband SEDs with response and selection."
+}
